@@ -17,7 +17,7 @@ Tell us your device, your iOS version, and the app version (**Settings → About
 
 ### Does it need the internet?
 
-No. Everything works offline — the wheels, the tools, the voice control. There is no account and nothing to sign in to. Airplane mode is fine.
+No. Everything works offline — the wheels, the tools, Secret Santa, the voice control. There is no account and nothing to sign in to. Airplane mode is fine.
 
 ### How do I add options to a wheel?
 
@@ -39,6 +39,14 @@ Yes. Every spin is a fresh random draw, and no result is weighted or decided in 
 
 Yes. In the editor, add a photo to any option, or use **Add photo options** to turn several pictures into one option each. Photos stay on your device.
 
+### How does Secret Santa work?
+
+In **Tools → Secret Santa**, add everyone taking part (from Contacts or by name), optionally add "won't give to" rules for partners, then tap **Match everyone**. Everyone gives to exactly one person and nobody gets themselves. Tell each person privately by message, or pass the phone around so each person sees only their own. Mark yourself as **This is me** and your Apple Watch shows your person — and only yours.
+
+### Why can I see everyone's person?
+
+Because there is no server: the matching happens on the organiser's phone, so the phone knows it. The app keeps the names covered by default and says so before showing them. If you'd rather not know, use pass the phone and look away.
+
 ### Can I change the colours?
 
 Yes — seven palettes, in light and dark. Pick one when you first open the app, or change it any time in **Settings → Theme**. You can also set a colour on an individual slice in the wheel editor.
@@ -51,7 +59,7 @@ Turn on **Settings → Announce winners aloud**. VoiceOver users are always told
 
 ## Subscriptions
 
-Spin Wheel is free to download and free to use. **Spin Wheel Premium** unlocks unlimited wheels, photo wheels, premium palettes and unlimited voice control.
+Spin Wheel is free to download and free to use. **Spin Wheel Premium** unlocks unlimited wheels, photo wheels, every wheel template, unlimited voice control, Finger Chooser and Name Picker, your full history and unlimited Secret Santa exchanges.
 
 ### Managing or cancelling
 

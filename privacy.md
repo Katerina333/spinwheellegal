@@ -3,11 +3,11 @@ layout: default
 title: Privacy Policy
 ---
 
-<p class="meta">Effective 27 September 2026 (Spin Wheel 1.1). Previous version: 4 September 2026.</p>
+<p class="meta">Effective 9 December 2026 (Spin Wheel 1.2). Previous version: 27 September 2026.</p>
 
 ## The short version
 
-**Your wheels, photos, names and spin results never leave your device.**
+**Your wheels, photos, names, Secret Santa exchanges and spin results never leave your device.**
 There is no account, no sign-up and no server of ours. Everything works in
 Airplane Mode.
 
@@ -29,6 +29,8 @@ your identity. You can switch all of it off at any time in
   remove the option.
 - **Spin history** — what each spin landed on, and when.
 - **Name Picker roster** — the names you last used, so you don't retype them.
+- **Secret Santa** (version 1.2 and later) — the people taking part, any phone
+  numbers you add, "won't give to" rules and who gives to whom.
 - **Settings** — your palette, appearance, sound and voice preferences.
 
 All of it lives in the app's private storage. Deleting the app deletes all of
@@ -37,6 +39,15 @@ it. There is no cloud copy and no way for us to retrieve it.
 ---
 
 ## Permissions the app may ask for
+
+### Contacts
+
+Only if you use **Choose from Contacts** when setting up a Secret Santa. iOS
+shows its own contact picker and hands the app just the people you pick — their
+names and phone numbers, at that moment. The app does not read your address book
+in the background and never uploads it. Messages to the people in an exchange are
+written in Apple's Messages composer, which shows you each message before you
+send it; the app never sends anything by itself.
 
 ### Photos
 
@@ -53,7 +64,7 @@ falls back to Apple's speech recognition service, and Apple's privacy policy
 covers that transcription. The app never records, stores or transmits audio
 itself.
 
-You can decline either of these and keep using everything else.
+You can decline any of these and keep using everything else.
 
 ---
 
@@ -111,7 +122,9 @@ deletes the app-instance identifier.
 ## Apple Watch
 
 Wheels sync between your iPhone and your paired Apple Watch using Apple's
-device-to-device Watch Connectivity, which does not pass through us.
+device-to-device Watch Connectivity, which does not pass through us. If you
+mark yourself as **This is me** in a Secret Santa, only *your own* person is sent
+to your watch — never the rest of the list.
 
 ---
 

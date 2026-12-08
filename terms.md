@@ -18,7 +18,9 @@ The terms below add to it; where they conflict, Apple's agreement wins.
 
 Spin Wheel is free to download and free to use. **Spin Wheel Premium** is an
 optional auto-renewable subscription that unlocks unlimited wheels, photo
-wheels, premium palettes and unlimited voice control.
+wheels, every wheel template, unlimited voice control and tools, your full
+history and unlimited Secret Santa exchanges. Premium is also available as a
+one-time purchase.
 
 - Payment is charged to your Apple Account at confirmation of purchase.
 - A subscription renews automatically unless it is cancelled at least 24 hours
